@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jerry Dim — Web3 Airdrop Hunter & On-Chain Educator</title>
+  <meta name="description" content="From zero to Web3 pro. Daily alpha threads, airdrop guides, on-chain analysis & AI prompts for crypto degens. Join 10k+ learners.">
+  <meta property="og:title" content="Jerry Dim — Master Web3 & Airdrops">
+  <meta property="og:description" content="Realistic education on crypto airdrops, on-chain data & AI tools. Follow @JerryDimm for daily threads.">
+  <meta property="og:image" content="https://jerrydim-web3-portfolio.vercel.app/og-image.jpg"> <!-- ganti nanti pakai gambar neon JD -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/web3@latest/dist/web3.min.js"></script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; background: #000; color: #fff; }
+    .neon-purple { text-shadow: 0 0 15px #a855f7, 0 0 30px #7e22ce; }
+    .neon-cyan { text-shadow: 0 0 15px #22d3ee, 0 0 30px #0891b2; }
+    .glass { background: rgba(30,30,50,0.4); backdrop-filter: blur(16px); border: 1px solid rgba(168,85,247,0.2); }
+    .glitch { animation: glitch 2s infinite; }
+    @keyframes glitch { 0%,100% { transform: translate(0); } 20% { transform: translate(-2px,2px); } 40% { transform: translate(2px,-2px); } }
+  </style>
+</head>
+<body class="overflow-x-hidden relative">
+
+  <!-- Particles BG -->
+  <div id="particles-js" class="absolute inset-0 z-0 pointer-events-none"></div>
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full z-50 glass border-b border-purple-500/30">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-4">
+        <div class="w-10 h-10 bg-gradient-to-br from-purple-600 to-cyan-500 rounded-xl flex items-center justify-center text-2xl font-black neon-purple">JD</div>
+        <h1 class="text-2xl font-black tracking-tighter neon-cyan">JERRY DIM</h1>
+      </div>
+      <div class="hidden md:flex gap-10 text-base font-medium">
+        <a href="#about" class="hover:text-cyan-400 transition">About</a>
+        <a href="#wins" class="hover:text-purple-400 transition">Airdrop Wins</a>
+        <a href="#threads" class="hover:text-pink-400 transition">Threads</a>
+        <a href="#offer" class="hover:text-cyan-400 transition">Offer</a>
+      </div>
+      <a href="https://x.com/JerryDimm" target="_blank" class="px-8 py-3 bg-gradient-to-r from-purple-600 to-cyan-500 rounded-full font-bold hover:scale-105 transition shadow-lg shadow-purple-500/30">
+        Follow @JerryDimm →
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="min-h-screen flex items-center relative pt-20">
+    <div class="absolute inset-0 bg-gradient-to-b from-purple-950/30 to-black"></div>
+    
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <div class="max-w-4xl">
+        <div class="inline-flex items-center gap-3 glass px-6 py-3 rounded-full mb-8 border border-purple-500/40">
+          <span class="relative flex h-4 w-4">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-70"></span>
+            <span class="relative inline-flex rounded-full h-4 w-4 bg-cyan-400"></span>
+          </span>
+          <span class="font-medium">LIVE ON-CHAIN ALPHA 24/7</span>
+        </div>
+
+        <h1 class="text-7xl md:text-9xl font-black leading-none neon-purple glitch mb-6">
+          ZERO<br>TO<br>ON-CHAIN
+        </h1>
+        
+        <p class="text-3xl md:text-4xl text-gray-300 mb-10 font-light">
+          Daily threads • Airdrop wins • On-chain mastery • AI prompts for degens
+        </p>
+
+        <div class="flex flex-wrap gap-6">
+          <a href="https://x.com/JerryDimm" target="_blank" class="px-12 py-6 bg-white text-black font-black rounded-full text-2xl hover:bg-purple-300 transition flex items-center gap-4 shadow-2xl shadow-white/20">
+            <i class="fa-brands fa-x-twitter text-3xl"></i> FOLLOW NOW
+          </a>
+          <button onclick="connectWallet()" class="px-12 py-6 border-4 border-cyan-400 rounded-full text-2xl font-bold hover:bg-cyan-500/20 transition flex items-center gap-4">
+            <i class="fa-solid fa-wallet text-3xl"></i> CONNECT WALLET
+          </button>
+        </div>
+
+        <div class="mt-16 grid grid-cols-3 gap-8 text-center">
+          <div>
+            <div class="text-5xl font-black neon-cyan">10K+</div>
+            <div class="text-gray-400 mt-2">Learners</div>
+          </div>
+          <div>
+            <div class="text-5xl font-black neon-purple">200+</div>
+            <div class="text-gray-400 mt-2">Airdrops Claimed</div>
+          </div>
+          <div>
+            <div class="text-5xl font-black neon-pink">∞</div>
+            <div class="text-gray-400 mt-2">Alpha Delivered</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center text-xs tracking-widest opacity-70 animate-bounce">
+      SCROLL FOR ALPHA ↓
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-32 bg-black/80">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <h2 class="text-6xl font-black mb-8 neon-purple">Jerry Dim Here</h2>
+          <p class="text-xl text-gray-300 leading-relaxed">
+            Ex-corporate → full Web3 degen since 2022. Now I live to hunt airdrops, read on-chain like a book, and drop realistic guides so you don't get rekt.
+          </p>
+          <p class="mt-6 text-lg text-gray-400">
+            Teaching 10k+ people how to actually win in crypto — no fluff, no hype.
+          </p>
+        </div>
+        <div class="glass rounded-3xl p-12">
+          <div class="text-sm uppercase tracking-widest mb-8 text-purple-400">Live Stats</div>
+          <div class="space-y-10 text-4xl font-bold">
+            <div class="flex justify-between"><span class="neon-cyan">1.5M+</span><span class="text-gray-400 text-xl">Impressions/mo</span></div>
+            <div class="flex justify-between"><span class="neon-purple">300+</span><span class="text-gray-400 text-xl">Threads</span></div>
+            <div class="flex justify-between"><span class="neon-pink">Top 1%</span><span class="text-gray-400 text-xl">Airdrop Hunter</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AIRDROP WINS -->
+  <section id="wins" class="py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-center text-6xl font-black mb-16 neon-cyan">Real Airdrop Wins</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="glass rounded-3xl p-10 hover:border-cyan-500 transition">
+          <div class="text-7xl mb-6">🏆</div>
+          <h3 class="text-3xl font-bold mb-4">$12K+</h3>
+          <p class="text-gray-300">LayerZero + zkSync combo (2024-2025)</p>
+        </div>
+        <div class="glass rounded-3xl p-10 hover:border-purple-500 transition">
+          <div class="text-7xl mb-6">🏆</div>
+          <h3 class="text-3xl font-bold mb-4">$8K+</h3>
+          <p class="text-gray-300">Blast & Base ecosystem farms</p>
+        </div>
+        <div class="glass rounded-3xl p-10 hover:border-pink-500 transition">
+          <div class="text-7xl mb-6">🏆</div>
+          <h3 class="text-3xl font-bold mb-4">Ongoing</h3>
+          <p class="text-gray-300">50+ testnets & retroactive drops</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER -->
+  <section id="offer" class="py-32 bg-gradient-to-b from-black to-purple-950/30">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-center text-6xl font-black mb-16 neon-purple">What You Get Daily</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="glass rounded-3xl p-12 hover:scale-105 transition">
+          <div class="text-8xl mb-6">🧵</div>
+          <h3 class="text-3xl font-bold mb-4 neon-cyan">Alpha Threads</h3>
+          <p class="text-gray-300 text-lg">On-chain breakdowns, new farms, wallet sniping tips.</p>
+        </div>
+        <div class="glass rounded-3xl p-12 hover:scale-105 transition">
+          <div class="text-8xl mb-6">🤖</div>
+          <h3 class="text-3xl font-bold mb-4 neon-purple">AI Prompt Vault</h3>
+          <p class="text-gray-300 text-lg">Pro prompts for Grok/ChatGPT — research, analysis, content.</p>
+        </div>
+        <div class="glass rounded-3xl p-12 hover:scale-105 transition">
+          <div class="text-8xl mb-6">🔍</div>
+          <h3 class="text-3xl font-bold mb-4 neon-pink">On-Chain Masterclass</h3>
+          <p class="text-gray-300 text-lg">Read wallets like pro. Spot whales. Avoid rugs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONNECT & CTA -->
+  <section class="py-32 text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-6xl font-black mb-8 neon-cyan">Level Up Your Web3 Game</h2>
+      <p class="text-2xl text-gray-400 mb-12">Connect wallet → get exclusive alpha. Follow for daily threads.</p>
+      
+      <button onclick="connectWallet()" class="px-16 py-8 text-4xl font-black bg-gradient-to-r from-purple-600 via-cyan-500 to-pink-500 rounded-full hover:scale-105 transition shadow-2xl shadow-purple-700/50">
+        CONNECT WALLET & JOIN
+      </button>
+      
+      <p class="mt-10 text-gray-500">No gas needed. Just pure alpha.</p>
+    </div>
+  </section>
+
+  <footer class="py-16 border-t border-purple-500/20 text-center text-gray-500">
+    © 2026 Jerry Dim • On-chain everything • Not financial advice — just real vibes
+  </footer>
+
+  <script>
+    // Particles cyberpunk
+    particlesJS("particles-js", {
+      particles: { number: { value: 80, density: { enable: true, value_area: 800 } },
+        color: { value: ["#a855f7", "#22d3ee", "#ec4899"] },
+        shape: { type: "circle" },
+        opacity: { value: 0.5, random: true },
+        size: { value: 3, random: true },
+        line_linked: { enable: true, distance: 150, color: "#8b5cf6", opacity: 0.4, width: 1 },
+        move: { enable: true, speed: 2, direction: "none", random: false, straight: false, out_mode: "out" }
+      },
+      interactivity: { detect_on: "canvas", events: { onhover: { enable: true, mode: "repulse" } } },
+      retina_detect: true
+    });
+
+    async function connectWallet() {
+      if (window.ethereum) {
+        try {
+          const accounts = await window.ethereum.request({ method: 'eth_requestAccounts' });
+          alert(`🟢 Connected: ${accounts[0].slice(0,6)}...${accounts[0].slice(-4)}`);
+          confetti({ particleCount: 300, spread: 100, origin: { y: 0.6 } });
+        } catch (err) { alert("Wallet connection failed 😿"); }
+      } else {
+        alert("Install MetaMask / WalletConnect first bro!");
+      }
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</body>
+</html>
